@@ -45,7 +45,6 @@ Motor de reserva de turnos para canchas de fútbol 5.
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=felipelamothe&show_icons=true&theme=tokyonight&locale=es" alt="Estadísticas de GitHub" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipelamothe&layout=compact&theme=tokyonight&locale=es" alt="Lenguajes más usados" />
 </p>
 
 <p align="center">
